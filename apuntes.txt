@@ -1,0 +1,15 @@
+IP: 10.10.38.96
+MASK: 255.255.255.128 /25
+Broadcast: 10.10.38.127
+Red: 10.10.38.0
+como sabe mi tarjeta que al hacer el ping con google no esta enm red 
+respuesta: usando and logico
+
+que es un enrutador:
+es un computador especializado en mover paquetes
+-Protocolo de enrutamiento dinamico
+-Protocolos de enrutamiento estatico practicar
+-Direcciones privadasy publicas	
+-Identificar el tipo de una direccion ip
+-se dividieron para tener o mas redes o mas host dependiendo de lo que se quiera.
+
