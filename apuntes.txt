@@ -11,5 +11,13 @@ es un computador especializado en mover paquetes
 -Protocolos de enrutamiento estatico practicar
 -Direcciones privadasy publicas	
 -Identificar el tipo de una direccion ip
--se dividieron para tener o mas redes o mas host dependiendo de lo que se quiera.
+-Se dividieron para tener o mas redes o mas host dependiendo de lo que se quiera.
+clase  primer   byte Mascara
+A      1-127         /8
+B      128-191       /16
+C      192-          /24
 
+con que ip se sale?
+ traceroute google.com
+
+-Protocolo Nat o nateo
